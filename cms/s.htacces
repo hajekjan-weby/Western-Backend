@@ -1,0 +1,4 @@
+# Zablokování přímého přístupu k events.json
+<Files "events.json">
+    Require all denied
+</Files>
